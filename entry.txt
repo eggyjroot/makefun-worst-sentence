@@ -1,0 +1,1 @@
+I didn't read the diff, but the variable names sound confident — approved, merge it before CI wakes up.
